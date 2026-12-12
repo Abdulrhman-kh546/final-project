@@ -1,0 +1,88 @@
+:root {
+    --font-main: Tahoma, Arial, sans-serif;
+    --primary-color: #0F766E;
+    --primary-text: #172B44;
+    --secondary-text: #526477;
+    --card-and-surfaces: #FFFFFF;
+    --page-background: #F5F7FB;
+    --dark-section: #172B44;
+    --dark-details: #F59E0B;
+    --border-color: #D7E0EA;
+    --light-green-background: #E1F3EF;
+    --cursor-color: #115E59;
+
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main{
+    background-color: var(--light-green-background);
+}
+body {
+    font-family: var(--card-and-surfaces);
+  
+}
+
+.header {
+    background-color: var(--card-and-surfaces);
+    display: flex;
+    flex-direction: row;
+}
+.logo{
+    background-color: var(--primary-color);
+    border:none;
+    border-radius: 12px;
+    color: var(--card-and-surfaces);
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+    margin: 1rem;
+    margin-inline-start: 5%;
+}
+.website-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-block: 16px;
+}
+.name-of-website{
+    color: var(--primary-text);
+    font-size: 1.5rem;
+    font-weight: bold;
+    
+}
+.description-of-website{
+    color: var(--secondary-text);
+    font-size: 1rem;
+    
+}
+
+.header-navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+    margin-right: auto;
+    margin-inline-end: 10%;
+}
+
+.header-button {
+    background-color: var(--card-and-surfaces); /* خلفية شفافة للأزرار العادية */
+    border: none;
+    border-radius: 10px;
+    color: var(--primary-color); /* لون نص رمادي داكن هادئ */
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 0.5rem 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+.header-button.active {
+    background-color:var(--border-color); 
+    color: var(--primary-color);
+    font-weight: bold;
+}

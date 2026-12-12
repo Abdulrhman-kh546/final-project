@@ -1,0 +1,170 @@
+@import "./shared.css";
+
+.first-con-in-page {
+    background-color: var(--border-color);
+    border-radius: 16px;
+    color: var(--primary-color);
+    width: fit-content;
+    padding: 6px;
+    margin-top: 40px;
+}
+
+.display-row {
+    display: flex;
+    flex-direction: row;
+    margin-inline-start: 5%;
+}
+
+.display-row-withow-margin1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.display-row-withow-margin {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.big-text {
+    margin-top: 10px;
+    color: var(--primary-text);
+    font-size: 50px;
+}
+
+.desc-of-madar {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: var(--secondary-text);
+}
+
+.button-show-course {
+    background-color: var(--primary-color);
+    color: var(--card-and-surfaces);
+    padding: 10PX;
+    margin-inline-end: 10px;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.button-show-Programs {
+    background-color: var(--card-and-surfaces);
+    color: black;
+    padding: 10PX;
+    margin-inline-end: 10px;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.number {
+    color: var(--dark-section);
+    font-size: 18px;
+    margin-inline-end: 10px;
+    margin-block: 10px;
+}
+
+.span-number {
+    color: var(--secondary-text);
+    font-size: 12px;
+}
+
+.first-container {
+    position: relative;
+    width: 30%;
+    height: fit-content;
+    background-color: var(--dark-section);
+    border-radius: 16px;
+    margin-top: 40px;
+    margin-inline-end: 10%;
+    margin-inline-start: auto;
+}
+
+.text-try-space {
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    width: auto;
+    padding: 10px;
+    background-color: var(--dark-details);
+    color: black;
+    border-radius: 16px;
+}
+
+.t-to-madar {
+    width: auto;
+   
+    color: var(--card-and-surfaces);
+    margin-block: 30px;
+    margin-right: 10px;
+    margin-left: 10px;
+   
+}
+.name-of-course{
+    background-color: var(--dark-section);
+    color: var(--card-and-surfaces);
+    font-size: 18px;
+    padding: 10px;
+    margin-inline: 6px;
+    border: 1px solid var(--card-and-surfaces);
+    border-radius: 12px;
+}
+.text-beild{
+    color: var(--card-and-surfaces);
+    font-size: 30px;
+    margin-block: 10px;
+    font-weight: bold;
+    margin-inline: 6px;
+}
+.text-under-beild{
+    color: var(--card-and-surfaces);
+    font-size: 16px;
+    margin-block: 10px;
+    margin-inline: 6px;
+}
+.wight-container{
+    display: flex;
+    flex-direction: row;
+    background-color: var(--card-and-surfaces);
+    width: 90%;
+    height: auto;
+    margin-inline: 5%;
+    margin-block: 10px;
+    border-radius: 12px;
+}
+.green-circle{
+    background-color:var(--cursor-color) ;
+    width: 10px;
+    height: 10px;
+    border-radius: 16px;
+    align-self: center;
+    margin-inline: 10px;
+}
+.firt-title-in-wighte-con{
+    font-size: 18px;
+    font-weight: bold;
+    color: var(primary-text);
+    padding-top: 20px;
+}
+.second-title-in-wighte-con{
+    font-size: 16px;
+    padding-bottom: 20px;
+    color: var(--secondary-text);
+}
+.start-con{
+    margin-top: 100px;
+    margin-inline-start: 5%;
+}
+.start-txt{
+    color: var(--cursor-color);
+    font-weight: bold;
+}
+.under-start-txt{
+    color: var(--primary-text);
+    font-weight: bold;
+    font-size: 30px;
+}
+.show-all-course{
+    color: var(--primary-color);
+    text-decoration: none;
+    margin-inline-end: 50px;
+}
